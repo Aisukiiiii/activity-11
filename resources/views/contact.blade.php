@@ -2,5 +2,5 @@
 
 @section('content')
     <h1>Contacto</h1>
-    <p>Escríbenos a: <strong>contacto@gmail.com</strong></p>
+    <p>Escríbenos a: <strong>Aaron@gmail.com</strong></p>
 @endsection
